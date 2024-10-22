@@ -4,44 +4,48 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Math Calculators</title>
 </head>
 <body>
     <h1>Math Calculators</h1>
-    <h2>Welcome to the math calculators! Here you can find a cosine law calculator, asymptote finder
-        and a Gregory-Leibniz pi approximation </h2>
-    <div class="CosineCalculator">
+    <h2>Welcome to the math calculators! Here you can find a cosine law calculator, asymptote finder, and a Gregory-Leibniz pi approximation.</h2>
+    
+    <div class="calculator">
+        <h3>Cosine Law Calculator</h3>
         <form>
             <label for="SideA">Side A:</label>
-            <input type="text">
+            <input type="text" id="SideA" name="SideA">
             <label for="SideB">Side B:</label>
-            <input type="text">
+            <input type="text" id="SideB" name="SideB">
             <label for="AngleC">Angle C:</label>
-            <input type="text">
+            <input type="text" id="AngleC" name="AngleC">
             <label for="SideC">Side C (Result):</label>
-            <input type="text">
+            <input type="text" id="SideC" name="SideC" disabled>
             <input type="submit" value="Calculate">
         </form>
     </div>
     
-    <div class="AsymptoteFinder">
+    <div class="calculator">
+        <h3>Asymptote Finder</h3>
         <form>
             <label for="mValueAF">m Value:</label>
-            <input type="text">
+            <input type="text" id="mValueAF" name="mValueAF">
             <label for="nValueAF">n Value:</label>
-            <input type="text">
+            <input type="text" id="nValueAF" name="nValueAF">
             <label for="AsymptoteType">Asymptote Type (Result):</label>
-            <input type="text">
+            <input type="text" id="AsymptoteType" name="AsymptoteType" disabled>
             <input type="submit" value="Calculate">
         </form>
     </div>
 
-    <div class="PiApprox">
+    <div class="calculator">
+        <h3>Pi Approximation</h3>
         <form>
             <label for="nValue">n Value:</label>
-            <input type="text">
-            <label for="PiApproxResult">Pi approximation (Result)</label>
-            <input type="text">
+            <input type="text" id="nValue" name="nValue">
+            <label for="PiApproxResult">Pi Approximation (Result):</label>
+            <input type="text" id="PiApproxResult" name="PiApproxResult" disabled>
             <input type="submit" value="Calculate">
         </form>
     </div>
